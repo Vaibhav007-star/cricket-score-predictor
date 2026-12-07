@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PitchCast — T20 Cricket Score Predictor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/css/cricket.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">🏏</div>
+      <div>
+        <h1>PitchCast Telemetry</h1>
+        <p class="subtitle">IPL Ball-by-Ball First-Innings Score Predictor · Match-Grouped CV</p>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <span class="pill-badge">{{ metrics.total_matches }} Matches</span>
+      <span class="pill-badge accent">{{ metrics.best_model }} · MAE ±{{ metrics.mae }}</span>
+      <button id="themeToggle" class="btn-ghost" type="button">☀ Light</button>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="kpi-strip">
+      <article class="kpi-card">
+        <span class="kpi-label">Match Snapshots</span>
+        <strong class="kpi-val mono">{{ "{:,}".format(metrics.total_deliveries_modeled) }}</strong>
+        <span class="kpi-sub">Overs 5–20 first innings</span>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">Test MAE (Match-Grouped)</span>
+        <strong class="kpi-val mono">±{{ metrics.mae }} runs</strong>
+        <span class="kpi-sub">RMSE {{ metrics.rmse }} · R² {{ metrics.r2 }}</span>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">Predicted Final Total</span>
+        <strong id="kpiPredScore" class="kpi-val mono accent-txt">--</strong>
+        <span id="kpiConfBand" class="kpi-sub">Range: -- to --</span>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">Current / Projected RR</span>
+        <strong id="kpiRates" class="kpi-val mono">-- / --</strong>
+        <span id="kpiResources" class="kpi-sub">-- balls · -- wkts left</span>
+      </article>
+    </section>
+
+    <section class="workspace-grid">
+      <div class="panel">
+        <div class="panel-head">
+          <div>
+            <h2>Live Match State Simulator</h2>
+            <p class="muted">Adjust match context to forecast 20-over first-innings score</p>
+          </div>
+        </div>
+        <form id="predictForm" class="sim-form">
+          <div class="field-grid">
+            <label>
+              <span>Batting Team</span>
+              <select id="battingTeam">
+                {% for t in metrics.teams %}
+                <option value="{{ t }}" {% if loop.index0 == 0 %}selected{% endif %}>{{ t }}</option>
+                {% endfor %}
+              </select>
+            </label>
+            <label>
+              <span>Bowling Team</span>
+              <select id="bowlingTeam">
+                {% for t in metrics.teams %}
+                <option value="{{ t }}" {% if loop.index0 == 1 %}selected{% endif %}>{{ t }}</option>
+                {% endfor %}
+              </select>
+            </label>
+          </div>
+          <label>
+            <span>Venue</span>
+            <select id="venueSelect">
+              {% for v in metrics.venues %}
+              <option value="{{ v }}" {% if loop.index0 == 0 %}selected{% endif %}>{{ v }}</option>
+              {% endfor %}
+            </select>
+          </label>
+          <div class="field-grid">
+            <label>
+              <span>Current Score</span>
+              <input type="number" id="currentScore" min="10" max="300" value="98" required />
+            </label>
+            <label>
+              <span>Overs Completed (5.0 – 19.5)</span>
+              <input type="number" id="oversCompleted" min="5.0" max="19.5" step="0.1" value="11.2" required />
+            </label>
+          </div>
+          <div class="field-grid">
+            <label>
+              <span>Wickets Lost (0 – 9)</span>
+              <input type="number" id="wicketsLost" min="0" max="9" value="2" required />
+            </label>
+            <label>
+              <span>Runs in Last 5 Overs</span>
+              <input type="number" id="last5Runs" min="0" max="140" value="46" required />
+            </label>
+          </div>
+          <button type="submit" class="btn-primary">Forecast Final Score</button>
+        </form>
+
+        <div class="chart-box">
+          <canvas id="trajectoryChart" height="190"></canvas>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <div>
+            <h2>3D Scoring Surface (Overs × Wickets × Total)</h2>
+            <p class="muted">Interactive Three.js resource surface with your live match beacon</p>
+          </div>
+        </div>
+        <div class="surface-wrap">
+          <canvas id="cricket3dCanvas"></canvas>
+          <div id="cricket3dFallback" class="fallback hidden">WebGL 3D view unavailable. Use the projected curve and venue charts.</div>
+        </div>
+        <div class="chart-box">
+          <canvas id="venueBarChart" height="165"></canvas>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="/static/js/cricket.js"></script>
+</body>
+</html>

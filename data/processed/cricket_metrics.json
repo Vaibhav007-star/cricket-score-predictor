@@ -1,0 +1,930 @@
+{
+  "dataset": "patrickb1912/ipl-complete-dataset-20082020",
+  "total_matches": 965,
+  "total_deliveries_modeled": 89616,
+  "test_matches": 193,
+  "best_model": "Ridge",
+  "mae": 13.65,
+  "rmse": 17.52,
+  "r2": 0.6347,
+  "ridge_baseline": {
+    "mae": 13.65,
+    "rmse": 17.52,
+    "r2": 0.6347
+  },
+  "hgb_model": {
+    "mae": 13.77,
+    "rmse": 18.06,
+    "r2": 0.6119
+  },
+  "teams": [
+    "Chennai Super Kings",
+    "Delhi Capitals",
+    "Gujarat Titans",
+    "Kolkata Knight Riders",
+    "Lucknow Super Giants",
+    "Mumbai Indians",
+    "Punjab Kings",
+    "Rajasthan Royals",
+    "Royal Challengers Bengaluru",
+    "Sunrisers Hyderabad"
+  ],
+  "venues": [
+    "Arun Jaitley Stadium",
+    "Arun Jaitley Stadium, Delhi",
+    "Barabati Stadium",
+    "Barsapara Cricket Stadium, Guwahati",
+    "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+    "Brabourne Stadium",
+    "Brabourne Stadium, Mumbai",
+    "Buffalo Park",
+    "De Beers Diamond Oval",
+    "Dr DY Patil Sports Academy",
+    "Dr DY Patil Sports Academy, Mumbai",
+    "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium",
+    "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",
+    "Dubai International Cricket Stadium",
+    "Eden Gardens",
+    "Eden Gardens, Kolkata",
+    "Feroz Shah Kotla",
+    "Himachal Pradesh Cricket Association Stadium",
+    "Himachal Pradesh Cricket Association Stadium, Dharamsala",
+    "Holkar Cricket Stadium",
+    "JSCA International Stadium Complex",
+    "Kingsmead",
+    "M Chinnaswamy Stadium",
+    "M Chinnaswamy Stadium, Bengaluru",
+    "M.Chinnaswamy Stadium",
+    "MA Chidambaram Stadium",
+    "MA Chidambaram Stadium, Chepauk",
+    "MA Chidambaram Stadium, Chepauk, Chennai",
+    "Maharaja Yadavindra Singh International Cricket Stadium, Mullanpur",
+    "Maharashtra Cricket Association Stadium",
+    "Maharashtra Cricket Association Stadium, Pune",
+    "Narendra Modi Stadium, Ahmedabad",
+    "New Wanderers Stadium",
+    "Newlands",
+    "OUTsurance Oval",
+    "Punjab Cricket Association IS Bindra Stadium",
+    "Punjab Cricket Association IS Bindra Stadium, Mohali",
+    "Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",
+    "Punjab Cricket Association Stadium, Mohali",
+    "Rajiv Gandhi International Stadium",
+    "Rajiv Gandhi International Stadium, Uppal",
+    "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
+    "Sardar Patel Stadium, Motera",
+    "Sawai Mansingh Stadium",
+    "Sawai Mansingh Stadium, Jaipur",
+    "Shaheed Veer Narayan Singh International Stadium",
+    "Sharjah Cricket Stadium",
+    "Sheikh Zayed Stadium",
+    "St George's Park",
+    "Subrata Roy Sahara Stadium",
+    "SuperSport Park",
+    "Vidarbha Cricket Association Stadium, Jamtha",
+    "Wankhede Stadium",
+    "Wankhede Stadium, Mumbai",
+    "Zayed Cricket Stadium, Abu Dhabi"
+  ],
+  "top_venues": [
+    {
+      "venue": "Eden Gardens",
+      "matches": 70,
+      "avg_first_innings": 162.2
+    },
+    {
+      "venue": "Wankhede Stadium",
+      "matches": 63,
+      "avg_first_innings": 169.5
+    },
+    {
+      "venue": "M Chinnaswamy Stadium",
+      "matches": 52,
+      "avg_first_innings": 168.5
+    },
+    {
+      "venue": "Feroz Shah Kotla",
+      "matches": 51,
+      "avg_first_innings": 163.1
+    },
+    {
+      "venue": "Dubai International Cricket Stadium",
+      "matches": 46,
+      "avg_first_innings": 163.8
+    },
+    {
+      "venue": "Wankhede Stadium, Mumbai",
+      "matches": 45,
+      "avg_first_innings": 177.1
+    },
+    {
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "matches": 44,
+      "avg_first_innings": 167.1
+    },
+    {
+      "venue": "Sawai Mansingh Stadium",
+      "matches": 43,
+      "avg_first_innings": 158.4
+    },
+    {
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "matches": 41,
+      "avg_first_innings": 160.9
+    },
+    {
+      "venue": "Punjab Cricket Association Stadium, Mohali",
+      "matches": 31,
+      "avg_first_innings": 167.4
+    },
+    {
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "matches": 28,
+      "avg_first_innings": 164.5
+    },
+    {
+      "venue": "Sharjah Cricket Stadium",
+      "matches": 28,
+      "avg_first_innings": 159.0
+    }
+  ],
+  "over_curve": [
+    {
+      "over": 1,
+      "avg_score": 3.3,
+      "avg_wickets": 0.1
+    },
+    {
+      "over": 2,
+      "avg_score": 10.0,
+      "avg_wickets": 0.29
+    },
+    {
+      "over": 3,
+      "avg_score": 17.8,
+      "avg_wickets": 0.53
+    },
+    {
+      "over": 4,
+      "avg_score": 26.1,
+      "avg_wickets": 0.76
+    },
+    {
+      "over": 5,
+      "avg_score": 34.4,
+      "avg_wickets": 1.01
+    },
+    {
+      "over": 6,
+      "avg_score": 43.0,
+      "avg_wickets": 1.26
+    },
+    {
+      "over": 7,
+      "avg_score": 50.3,
+      "avg_wickets": 1.49
+    },
+    {
+      "over": 8,
+      "avg_score": 57.5,
+      "avg_wickets": 1.68
+    },
+    {
+      "over": 9,
+      "avg_score": 65.0,
+      "avg_wickets": 1.91
+    },
+    {
+      "over": 10,
+      "avg_score": 72.6,
+      "avg_wickets": 2.13
+    },
+    {
+      "over": 11,
+      "avg_score": 80.5,
+      "avg_wickets": 2.36
+    },
+    {
+      "over": 12,
+      "avg_score": 88.4,
+      "avg_wickets": 2.61
+    },
+    {
+      "over": 13,
+      "avg_score": 96.5,
+      "avg_wickets": 2.86
+    },
+    {
+      "over": 14,
+      "avg_score": 104.7,
+      "avg_wickets": 3.14
+    },
+    {
+      "over": 15,
+      "avg_score": 113.4,
+      "avg_wickets": 3.44
+    },
+    {
+      "over": 16,
+      "avg_score": 122.6,
+      "avg_wickets": 3.76
+    },
+    {
+      "over": 17,
+      "avg_score": 132.0,
+      "avg_wickets": 4.09
+    },
+    {
+      "over": 18,
+      "avg_score": 142.0,
+      "avg_wickets": 4.54
+    },
+    {
+      "over": 19,
+      "avg_score": 152.9,
+      "avg_wickets": 4.99
+    },
+    {
+      "over": 20,
+      "avg_score": 164.9,
+      "avg_wickets": 5.56
+    }
+  ],
+  "surface_3d": [
+    {
+      "over": 5,
+      "wickets_lost": 0,
+      "predicted_score": 180.8
+    },
+    {
+      "over": 5,
+      "wickets_lost": 1,
+      "predicted_score": 173.0
+    },
+    {
+      "over": 5,
+      "wickets_lost": 2,
+      "predicted_score": 167.0
+    },
+    {
+      "over": 5,
+      "wickets_lost": 3,
+      "predicted_score": 159.2
+    },
+    {
+      "over": 5,
+      "wickets_lost": 4,
+      "predicted_score": 153.2
+    },
+    {
+      "over": 5,
+      "wickets_lost": 5,
+      "predicted_score": 145.4
+    },
+    {
+      "over": 5,
+      "wickets_lost": 6,
+      "predicted_score": 137.7
+    },
+    {
+      "over": 5,
+      "wickets_lost": 7,
+      "predicted_score": 131.6
+    },
+    {
+      "over": 5,
+      "wickets_lost": 8,
+      "predicted_score": 123.8
+    },
+    {
+      "over": 6,
+      "wickets_lost": 0,
+      "predicted_score": 181.3
+    },
+    {
+      "over": 6,
+      "wickets_lost": 1,
+      "predicted_score": 175.4
+    },
+    {
+      "over": 6,
+      "wickets_lost": 2,
+      "predicted_score": 168.0
+    },
+    {
+      "over": 6,
+      "wickets_lost": 3,
+      "predicted_score": 162.1
+    },
+    {
+      "over": 6,
+      "wickets_lost": 4,
+      "predicted_score": 154.7
+    },
+    {
+      "over": 6,
+      "wickets_lost": 5,
+      "predicted_score": 147.3
+    },
+    {
+      "over": 6,
+      "wickets_lost": 6,
+      "predicted_score": 141.5
+    },
+    {
+      "over": 6,
+      "wickets_lost": 7,
+      "predicted_score": 134.1
+    },
+    {
+      "over": 6,
+      "wickets_lost": 8,
+      "predicted_score": 128.2
+    },
+    {
+      "over": 7,
+      "wickets_lost": 0,
+      "predicted_score": 183.3
+    },
+    {
+      "over": 7,
+      "wickets_lost": 1,
+      "predicted_score": 176.1
+    },
+    {
+      "over": 7,
+      "wickets_lost": 2,
+      "predicted_score": 170.4
+    },
+    {
+      "over": 7,
+      "wickets_lost": 3,
+      "predicted_score": 163.2
+    },
+    {
+      "over": 7,
+      "wickets_lost": 4,
+      "predicted_score": 156.1
+    },
+    {
+      "over": 7,
+      "wickets_lost": 5,
+      "predicted_score": 150.4
+    },
+    {
+      "over": 7,
+      "wickets_lost": 6,
+      "predicted_score": 143.2
+    },
+    {
+      "over": 7,
+      "wickets_lost": 7,
+      "predicted_score": 137.5
+    },
+    {
+      "over": 7,
+      "wickets_lost": 8,
+      "predicted_score": 130.3
+    },
+    {
+      "over": 8,
+      "wickets_lost": 0,
+      "predicted_score": 183.8
+    },
+    {
+      "over": 8,
+      "wickets_lost": 1,
+      "predicted_score": 178.2
+    },
+    {
+      "over": 8,
+      "wickets_lost": 2,
+      "predicted_score": 171.2
+    },
+    {
+      "over": 8,
+      "wickets_lost": 3,
+      "predicted_score": 164.3
+    },
+    {
+      "over": 8,
+      "wickets_lost": 4,
+      "predicted_score": 158.6
+    },
+    {
+      "over": 8,
+      "wickets_lost": 5,
+      "predicted_score": 151.7
+    },
+    {
+      "over": 8,
+      "wickets_lost": 6,
+      "predicted_score": 146.0
+    },
+    {
+      "over": 8,
+      "wickets_lost": 7,
+      "predicted_score": 139.1
+    },
+    {
+      "over": 8,
+      "wickets_lost": 8,
+      "predicted_score": 132.2
+    },
+    {
+      "over": 9,
+      "wickets_lost": 0,
+      "predicted_score": 185.6
+    },
+    {
+      "over": 9,
+      "wickets_lost": 1,
+      "predicted_score": 178.8
+    },
+    {
+      "over": 9,
+      "wickets_lost": 2,
+      "predicted_score": 172.1
+    },
+    {
+      "over": 9,
+      "wickets_lost": 3,
+      "predicted_score": 166.5
+    },
+    {
+      "over": 9,
+      "wickets_lost": 4,
+      "predicted_score": 159.7
+    },
+    {
+      "over": 9,
+      "wickets_lost": 5,
+      "predicted_score": 154.1
+    },
+    {
+      "over": 9,
+      "wickets_lost": 6,
+      "predicted_score": 147.3
+    },
+    {
+      "over": 9,
+      "wickets_lost": 7,
+      "predicted_score": 140.5
+    },
+    {
+      "over": 9,
+      "wickets_lost": 8,
+      "predicted_score": 135.0
+    },
+    {
+      "over": 10,
+      "wickets_lost": 0,
+      "predicted_score": 186.2
+    },
+    {
+      "over": 10,
+      "wickets_lost": 1,
+      "predicted_score": 179.6
+    },
+    {
+      "over": 10,
+      "wickets_lost": 2,
+      "predicted_score": 174.1
+    },
+    {
+      "over": 10,
+      "wickets_lost": 3,
+      "predicted_score": 167.4
+    },
+    {
+      "over": 10,
+      "wickets_lost": 4,
+      "predicted_score": 161.9
+    },
+    {
+      "over": 10,
+      "wickets_lost": 5,
+      "predicted_score": 155.2
+    },
+    {
+      "over": 10,
+      "wickets_lost": 6,
+      "predicted_score": 148.5
+    },
+    {
+      "over": 10,
+      "wickets_lost": 7,
+      "predicted_score": 143.0
+    },
+    {
+      "over": 10,
+      "wickets_lost": 8,
+      "predicted_score": 136.4
+    },
+    {
+      "over": 11,
+      "wickets_lost": 0,
+      "predicted_score": 186.9
+    },
+    {
+      "over": 11,
+      "wickets_lost": 1,
+      "predicted_score": 181.4
+    },
+    {
+      "over": 11,
+      "wickets_lost": 2,
+      "predicted_score": 174.8
+    },
+    {
+      "over": 11,
+      "wickets_lost": 3,
+      "predicted_score": 169.4
+    },
+    {
+      "over": 11,
+      "wickets_lost": 4,
+      "predicted_score": 162.8
+    },
+    {
+      "over": 11,
+      "wickets_lost": 5,
+      "predicted_score": 156.2
+    },
+    {
+      "over": 11,
+      "wickets_lost": 6,
+      "predicted_score": 150.8
+    },
+    {
+      "over": 11,
+      "wickets_lost": 7,
+      "predicted_score": 144.2
+    },
+    {
+      "over": 11,
+      "wickets_lost": 8,
+      "predicted_score": 138.7
+    },
+    {
+      "over": 12,
+      "wickets_lost": 0,
+      "predicted_score": 188.6
+    },
+    {
+      "over": 12,
+      "wickets_lost": 1,
+      "predicted_score": 182.1
+    },
+    {
+      "over": 12,
+      "wickets_lost": 2,
+      "predicted_score": 176.7
+    },
+    {
+      "over": 12,
+      "wickets_lost": 3,
+      "predicted_score": 170.2
+    },
+    {
+      "over": 12,
+      "wickets_lost": 4,
+      "predicted_score": 163.7
+    },
+    {
+      "over": 12,
+      "wickets_lost": 5,
+      "predicted_score": 158.3
+    },
+    {
+      "over": 12,
+      "wickets_lost": 6,
+      "predicted_score": 151.8
+    },
+    {
+      "over": 12,
+      "wickets_lost": 7,
+      "predicted_score": 146.4
+    },
+    {
+      "over": 12,
+      "wickets_lost": 8,
+      "predicted_score": 139.9
+    },
+    {
+      "over": 13,
+      "wickets_lost": 0,
+      "predicted_score": 189.3
+    },
+    {
+      "over": 13,
+      "wickets_lost": 1,
+      "predicted_score": 183.9
+    },
+    {
+      "over": 13,
+      "wickets_lost": 2,
+      "predicted_score": 177.5
+    },
+    {
+      "over": 13,
+      "wickets_lost": 3,
+      "predicted_score": 171.1
+    },
+    {
+      "over": 13,
+      "wickets_lost": 4,
+      "predicted_score": 165.7
+    },
+    {
+      "over": 13,
+      "wickets_lost": 5,
+      "predicted_score": 159.3
+    },
+    {
+      "over": 13,
+      "wickets_lost": 6,
+      "predicted_score": 153.9
+    },
+    {
+      "over": 13,
+      "wickets_lost": 7,
+      "predicted_score": 147.5
+    },
+    {
+      "over": 13,
+      "wickets_lost": 8,
+      "predicted_score": 141.0
+    },
+    {
+      "over": 14,
+      "wickets_lost": 0,
+      "predicted_score": 191.0
+    },
+    {
+      "over": 14,
+      "wickets_lost": 1,
+      "predicted_score": 184.6
+    },
+    {
+      "over": 14,
+      "wickets_lost": 2,
+      "predicted_score": 178.3
+    },
+    {
+      "over": 14,
+      "wickets_lost": 3,
+      "predicted_score": 172.9
+    },
+    {
+      "over": 14,
+      "wickets_lost": 4,
+      "predicted_score": 166.5
+    },
+    {
+      "over": 14,
+      "wickets_lost": 5,
+      "predicted_score": 161.2
+    },
+    {
+      "over": 14,
+      "wickets_lost": 6,
+      "predicted_score": 154.8
+    },
+    {
+      "over": 14,
+      "wickets_lost": 7,
+      "predicted_score": 148.5
+    },
+    {
+      "over": 14,
+      "wickets_lost": 8,
+      "predicted_score": 143.1
+    },
+    {
+      "over": 15,
+      "wickets_lost": 0,
+      "predicted_score": 191.7
+    },
+    {
+      "over": 15,
+      "wickets_lost": 1,
+      "predicted_score": 185.4
+    },
+    {
+      "over": 15,
+      "wickets_lost": 2,
+      "predicted_score": 180.0
+    },
+    {
+      "over": 15,
+      "wickets_lost": 3,
+      "predicted_score": 173.7
+    },
+    {
+      "over": 15,
+      "wickets_lost": 4,
+      "predicted_score": 168.4
+    },
+    {
+      "over": 15,
+      "wickets_lost": 5,
+      "predicted_score": 162.1
+    },
+    {
+      "over": 15,
+      "wickets_lost": 6,
+      "predicted_score": 155.8
+    },
+    {
+      "over": 15,
+      "wickets_lost": 7,
+      "predicted_score": 150.4
+    },
+    {
+      "over": 15,
+      "wickets_lost": 8,
+      "predicted_score": 144.1
+    },
+    {
+      "over": 16,
+      "wickets_lost": 0,
+      "predicted_score": 192.4
+    },
+    {
+      "over": 16,
+      "wickets_lost": 1,
+      "predicted_score": 187.1
+    },
+    {
+      "over": 16,
+      "wickets_lost": 2,
+      "predicted_score": 180.8
+    },
+    {
+      "over": 16,
+      "wickets_lost": 3,
+      "predicted_score": 175.5
+    },
+    {
+      "over": 16,
+      "wickets_lost": 4,
+      "predicted_score": 169.2
+    },
+    {
+      "over": 16,
+      "wickets_lost": 5,
+      "predicted_score": 163.0
+    },
+    {
+      "over": 16,
+      "wickets_lost": 6,
+      "predicted_score": 157.7
+    },
+    {
+      "over": 16,
+      "wickets_lost": 7,
+      "predicted_score": 151.4
+    },
+    {
+      "over": 16,
+      "wickets_lost": 8,
+      "predicted_score": 146.1
+    },
+    {
+      "over": 17,
+      "wickets_lost": 0,
+      "predicted_score": 194.0
+    },
+    {
+      "over": 17,
+      "wickets_lost": 1,
+      "predicted_score": 187.8
+    },
+    {
+      "over": 17,
+      "wickets_lost": 2,
+      "predicted_score": 182.5
+    },
+    {
+      "over": 17,
+      "wickets_lost": 3,
+      "predicted_score": 176.3
+    },
+    {
+      "over": 17,
+      "wickets_lost": 4,
+      "predicted_score": 170.1
+    },
+    {
+      "over": 17,
+      "wickets_lost": 5,
+      "predicted_score": 164.8
+    },
+    {
+      "over": 17,
+      "wickets_lost": 6,
+      "predicted_score": 158.6
+    },
+    {
+      "over": 17,
+      "wickets_lost": 7,
+      "predicted_score": 153.3
+    },
+    {
+      "over": 17,
+      "wickets_lost": 8,
+      "predicted_score": 147.0
+    },
+    {
+      "over": 18,
+      "wickets_lost": 0,
+      "predicted_score": 194.7
+    },
+    {
+      "over": 18,
+      "wickets_lost": 1,
+      "predicted_score": 189.5
+    },
+    {
+      "over": 18,
+      "wickets_lost": 2,
+      "predicted_score": 183.3
+    },
+    {
+      "over": 18,
+      "wickets_lost": 3,
+      "predicted_score": 177.1
+    },
+    {
+      "over": 18,
+      "wickets_lost": 4,
+      "predicted_score": 171.8
+    },
+    {
+      "over": 18,
+      "wickets_lost": 5,
+      "predicted_score": 165.6
+    },
+    {
+      "over": 18,
+      "wickets_lost": 6,
+      "predicted_score": 160.4
+    },
+    {
+      "over": 18,
+      "wickets_lost": 7,
+      "predicted_score": 154.2
+    },
+    {
+      "over": 18,
+      "wickets_lost": 8,
+      "predicted_score": 148.0
+    },
+    {
+      "over": 19,
+      "wickets_lost": 0,
+      "predicted_score": 196.4
+    },
+    {
+      "over": 19,
+      "wickets_lost": 1,
+      "predicted_score": 190.2
+    },
+    {
+      "over": 19,
+      "wickets_lost": 2,
+      "predicted_score": 184.0
+    },
+    {
+      "over": 19,
+      "wickets_lost": 3,
+      "predicted_score": 178.8
+    },
+    {
+      "over": 19,
+      "wickets_lost": 4,
+      "predicted_score": 172.6
+    },
+    {
+      "over": 19,
+      "wickets_lost": 5,
+      "predicted_score": 167.4
+    },
+    {
+      "over": 19,
+      "wickets_lost": 6,
+      "predicted_score": 161.2
+    },
+    {
+      "over": 19,
+      "wickets_lost": 7,
+      "predicted_score": 155.1
+    },
+    {
+      "over": 19,
+      "wickets_lost": 8,
+      "predicted_score": 149.8
+    }
+  ]
+}
